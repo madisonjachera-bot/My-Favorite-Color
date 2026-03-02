@@ -1,0 +1,44 @@
+/* Page's background & fonts */
+
+body {
+
+    background-color: rgb(129, 12, 12);
+
+    color: rgb(245, 214, 214);
+
+    font-family: "Brush Script MT";
+
+}
+
+
+/* Title (Header 1) */
+
+h1 {
+
+    color:rgb(255, 241, 241);
+
+    text-align: center;
+
+}
+
+/* Header (Header 2) */
+
+h2 {
+
+    color: rgb(255, 238, 238);
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+    text-align: center;
+
+}
+
+/* Paragraph */
+
+p {
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+    font-size: larger;
+
+}
